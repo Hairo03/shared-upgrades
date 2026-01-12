@@ -1,0 +1,8 @@
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\TeamUpgrades.csproj.AssemblyReference.cache
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\TeamUpgrades.GeneratedMSBuildEditorConfig.editorconfig
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\TeamUpgrades.AssemblyInfoInputs.cache
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\TeamUpgrades.AssemblyInfo.cs
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\TeamUpgrades.csproj.CoreCompileInputs.cache
+D:\dev\repos\MyREPOProjects\TeamUpgrades\bin\Debug\netstandard2.1\TeamUpgrades.deps.json
+D:\dev\repos\MyREPOProjects\TeamUpgrades\bin\Debug\netstandard2.1\TeamUpgrades.dll
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\TeamUpgrades.dll

@@ -1,0 +1,8 @@
+D:\dev\repos\MyREPOProjects\TeamUpgrades\bin\Debug\netstandard2.1\SharedUpgrades.deps.json
+D:\dev\repos\MyREPOProjects\TeamUpgrades\bin\Debug\netstandard2.1\SharedUpgrades.dll
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\SharedUpgrades.csproj.AssemblyReference.cache
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\SharedUpgrades.GeneratedMSBuildEditorConfig.editorconfig
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\SharedUpgrades.AssemblyInfoInputs.cache
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\SharedUpgrades.AssemblyInfo.cs
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\SharedUpgrades.csproj.CoreCompileInputs.cache
+D:\dev\repos\MyREPOProjects\TeamUpgrades\obj\Debug\netstandard2.1\SharedUpgrades.dll
