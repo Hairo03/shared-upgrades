@@ -2,6 +2,8 @@
 
 A BepInEx mod for R.E.P.O. that makes all player upgrades shared across the entire team.
 
+Download from [ThunderStore](https://thunderstore.io/c/repo/p/hairo/SharedUpgrades/)
+
 ## Installation
 
 ### Prerequisites
