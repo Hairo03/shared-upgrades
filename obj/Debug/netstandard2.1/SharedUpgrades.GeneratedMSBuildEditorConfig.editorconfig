@@ -1,6 +1,6 @@
 is_global = true
 build_property.RootNamespace = SharedUpgrades
-build_property.ProjectDir = D:\dev\repos\MyREPOProjects\VS Solutions\TeamUpgrades\
+build_property.ProjectDir = D:\dev\repos\MyREPOProjects\VS Solutions\SharedUpgrades\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTUseWindowsUIXamlProjections = false

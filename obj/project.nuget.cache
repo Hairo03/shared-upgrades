@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wmO3VSQBrq8=",
+  "dgSpecHash": "8vri1Xw7qjg=",
   "success": false,
-  "projectFilePath": "D:\\dev\\repos\\MyREPOProjects\\VS Solutions\\TeamUpgrades\\SharedUpgrades.csproj",
+  "projectFilePath": "D:\\dev\\repos\\MyREPOProjects\\VS Solutions\\SharedUpgrades\\SharedUpgrades.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\theha\\.nuget\\packages\\bepinex.analyzers\\1.0.8\\bepinex.analyzers.1.0.8.nupkg.sha512",
     "C:\\Users\\theha\\.nuget\\packages\\bepinex.assemblypublicizer.msbuild\\0.4.1\\bepinex.assemblypublicizer.msbuild.0.4.1.nupkg.sha512",
@@ -52,8 +52,8 @@
       "code": "NU1605",
       "level": "Error",
       "message": "Warning As Error: Detected package downgrade: UnityEngine.Modules from 2022.3.62 to 2022.3.21. Reference the package directly from the project to select a different version. \r\n SharedUpgrades -> R.E.P.O.GameLibs.Steam 0.3.0-ngd.0 -> UnityEngine.Modules (>= 2022.3.62) \r\n SharedUpgrades -> UnityEngine.Modules (>= 2022.3.21)",
-      "projectPath": "D:\\dev\\repos\\MyREPOProjects\\VS Solutions\\TeamUpgrades\\SharedUpgrades.csproj",
-      "filePath": "D:\\dev\\repos\\MyREPOProjects\\VS Solutions\\TeamUpgrades\\SharedUpgrades.csproj",
+      "projectPath": "D:\\dev\\repos\\MyREPOProjects\\VS Solutions\\SharedUpgrades\\SharedUpgrades.csproj",
+      "filePath": "D:\\dev\\repos\\MyREPOProjects\\VS Solutions\\SharedUpgrades\\SharedUpgrades.csproj",
       "libraryId": "UnityEngine.Modules",
       "targetGraphs": [
         ".NETStandard,Version=v2.1"

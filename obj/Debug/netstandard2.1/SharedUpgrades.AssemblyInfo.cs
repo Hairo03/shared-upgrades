@@ -62,7 +62,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("hairo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5b588a94657a1c734153aa722ddd89ddaaf769e")]
 [assembly: System.Reflection.AssemblyProductAttribute("SharedUpgrades")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SharedUpgrades")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
